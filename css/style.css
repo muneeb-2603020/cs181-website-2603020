@@ -22,3 +22,20 @@ body.dark {
   --shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
 }
 
+/* Base */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+h1, h2, h3 { line-height: 1.25; color: var(--primary-dark); }
+img { max-width: 100%; height: auto; display: block; }
+main section p:first-of-type::first-letter { font-weight: 600; }
+.note::before { content: "Note: "; font-weight: 600; }
+.container { max-width: 1000px; margin: 0 auto; padding: 1.5rem 1rem; }
+
