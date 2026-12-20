@@ -155,3 +155,22 @@ tbody tr:nth-child(even) { background: var(--bg); }
 }
 .filters button.active { background: var(--primary); color: #fff; }
 
+/* Form */
+.form { max-width: 560px; }
+.field { display: flex; flex-direction: column; margin-bottom: 1rem; }
+label { font-weight: 600; margin-bottom: 0.25rem; }
+input, select, textarea {
+  font: inherit;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+}
+input[type="email"] { border-left: 4px solid var(--accent); }
+input:focus, select:focus, textarea:focus { outline: 3px solid var(--accent); border-color: var(--accent); }
+.invalid { border-color: #c0392b; }
+.form-msg { font-weight: 600; }
+.form-msg.error { color: #c0392b; }
+.form-msg.success { color: var(--primary-dark); }
+
