@@ -1,0 +1,24 @@
+/* Variables */
+:root {
+  --bg: #f6faf8;
+  --surface: #ffffff;
+  --text: #1f2d2a;
+  --muted: #5b6b66;
+  --primary: #2f6f5e;
+  --primary-dark: #20503f;
+  --accent: #e07a2f;
+  --border: #d3e0db;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+body.dark {
+  --bg: #121b19;
+  --surface: #1c2926;
+  --text: #e8f1ee;
+  --muted: #a3b5af;
+  --primary: #5fbfa3;
+  --primary-dark: #8ad8c0;
+  --accent: #f0974f;
+  --border: #33463f;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
