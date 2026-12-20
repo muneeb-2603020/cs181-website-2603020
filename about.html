@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | SpendWise</title>
+  <meta name="description" content="SpendWise helps university students plan and track their monthly budget.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="images/savings.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Spend<span>Wise</span></a>
+    <button id="menuBtn" class="icon-btn menu-btn" type="button" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+    <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+      <ul><li><a href="index.html">Home</a></li><li><a href="about.html" aria-current="page">About</a></li><li><a href="categories.html">Categories</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </nav>
+    <button id="darkBtn" class="icon-btn" type="button" aria-label="Toggle dark mode">Dark</button>
+  </header>
+  <main>
+    <section class="container">
+      <h1>About SpendWise</h1>
+      <p>SpendWise is a student budget planner website made for university students who manage their own money for the first time. Living away from home brings many new costs, and it is not always clear where the money goes.</p>
+      <p>Our goal is simple: help students understand their spending habits and manage their money more wisely, using clear categories, basic guidance and practical saving tips.</p>
+    </section>
+
+    <section class="container">
+      <h2>What we cover</h2>
+      <div class="grid-3">
+        <article class="card"><h3>Hostel rent</h3><p>The biggest fixed cost for many students, including utilities.</p></article>
+        <article class="card"><h3>Food</h3><p>Mess, canteen and delivery meals add up quickly.</p></article>
+        <article class="card"><h3>Transport</h3><p>Daily commute, rickshaws and trips home.</p></article>
+        <article class="card"><h3>Education</h3><p>Books, printing, course material and exam fees.</p></article>
+        <article class="card"><h3>Personal needs</h3><p>Phone data, toiletries, clothes and small treats.</p></article>
+        <article class="card"><h3>Savings</h3><p>A small emergency fund protects you from surprises.</p></article>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2>Budgeting rules of thumb</h2>
+      <ul class="check-list">
+        <li>Pay yourself first: move savings aside on day one.</li>
+        <li>Track every expense for one month.</li>
+        <li>Separate needs from wants.</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> SpendWise &ndash; Student Budget Planner. Built for CS-181.</p>
+    <p id="clock" class="clock"></p>
+  </footer>
+  <button id="backToTop" class="back-to-top" type="button" hidden>Back to top</button>
+</body>
+</html>
