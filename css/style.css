@@ -78,3 +78,14 @@ a:active { color: var(--primary-dark); }
 }
 .icon-btn:hover { border-color: var(--primary); }
 
+/* Hero */
+.hero {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+.hero img { border-radius: 20px; margin: 0 auto; }
+
