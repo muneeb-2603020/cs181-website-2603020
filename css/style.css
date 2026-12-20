@@ -192,3 +192,11 @@ input:focus, select:focus, textarea:focus { outline: 3px solid var(--accent); bo
 }
 .back-to-top[hidden] { display: none; }
 
+/* Medium screens */
+@media (min-width: 600px) {
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .toolbar { grid-template-columns: auto 1fr; align-items: center; }
+  .filters { grid-column: 1 / -1; }
+  .hero h1 { font-size: 2.2rem; }
+}
+
