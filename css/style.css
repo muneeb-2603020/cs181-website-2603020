@@ -89,3 +89,20 @@ a:active { color: var(--primary-dark); }
 }
 .hero img { border-radius: 20px; margin: 0 auto; }
 
+/* Buttons */
+.btn {
+  display: inline-block;
+  font: inherit;
+  padding: 0.6rem 1.2rem;
+  margin: 0.25rem 0.25rem 0.25rem 0;
+  border: 2px solid var(--primary);
+  border-radius: 999px;
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn:link, .btn:visited { color: #fff; }
+.btn:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-outline, .btn-outline:link, .btn-outline:visited { background: transparent; color: var(--primary); }
+
