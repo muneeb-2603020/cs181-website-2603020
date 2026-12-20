@@ -119,3 +119,25 @@ th, td { padding: 0.6rem 0.8rem; border: 1px solid var(--border); text-align: le
 thead th { background: var(--primary); color: #fff; }
 tbody tr:nth-child(even) { background: var(--bg); }
 
+/* Cards and grid */
+.grid-3 { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+.card {
+  margin: 0;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+.card img { width: 72px; height: 72px; border-radius: 16px; margin-bottom: 0.5rem; }
+.card h3 { margin: 0.2rem 0; }
+.tag {
+  display: inline-block;
+  padding: 0.1rem 0.7rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.8rem;
+}
+.amount { font-weight: 600; color: var(--primary-dark); }
+
