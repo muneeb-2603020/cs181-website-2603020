@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | SpendWise</title>
+  <meta name="description" content="SpendWise helps university students plan and track their monthly budget.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="images/savings.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Spend<span>Wise</span></a>
+    <button id="menuBtn" class="icon-btn menu-btn" type="button" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+    <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+      <ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="about.html">About</a></li><li><a href="categories.html">Categories</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </nav>
+    <button id="darkBtn" class="icon-btn" type="button" aria-label="Toggle dark mode">Dark</button>
+  </header>
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <h1>Make your monthly allowance last</h1>
+        <p>SpendWise helps university students understand where their money goes &ndash; from hostel rent to chai breaks &ndash; and build simple habits to save more.</p>
+        <p><a class="btn" href="categories.html">Explore expense categories</a> <a class="btn btn-outline" href="#sample-budget">See a sample budget</a></p>
+      </div>
+      <img src="images/hero.svg" alt="Illustration of a piggy bank with coins and a graduation cap">
+    </section>
+
+    <section class="container" id="why">
+      <h2>Why budget as a student?</h2>
+      <p>Most students receive a fixed amount each month. Without a plan, it is easy to run out of money before the month ends. A budget gives every rupee a job.</p>
+      <ul class="check-list">
+        <li>Know your fixed costs such as rent and fees.</li>
+        <li>Limit flexible costs such as food delivery and outings.</li>
+        <li>Set aside a small amount for savings and emergencies.</li>
+      </ul>
+      <p>Want to learn more? Read the beginner guides on <a href="https://www.investopedia.com/" target="_blank" rel="noopener">Investopedia</a>.</p>
+    </section>
+
+    <section class="container" id="sample-budget">
+      <h2>Sample monthly budget (PKR 40,000)</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>A suggested split of a student's monthly allowance</caption>
+          <thead>
+            <tr><th scope="col">Category</th><th scope="col">Amount (PKR)</th><th scope="col">Share</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Hostel rent</td><td>15,000</td><td>37.5%</td></tr>
+            <tr><td>Food</td><td>10,000</td><td>25%</td></tr>
+            <tr><td>Transport</td><td>4,000</td><td>10%</td></tr>
+            <tr><td>Education</td><td>5,000</td><td>12.5%</td></tr>
+            <tr><td>Personal needs</td><td>3,000</td><td>7.5%</td></tr>
+            <tr><td>Savings</td><td>3,000</td><td>7.5%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">These numbers are an example only. Adjust them to your own situation.</p>
+    </section>
+
+    <section class="container">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li>Write down your monthly allowance.</li>
+        <li>List your expenses under the five categories.</li>
+        <li>Compare your plan with the saving tips.</li>
+        <li>Review at the end of the month and improve.</li>
+      </ol>
+      <p><a href="#top">Back to the top of the page</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> SpendWise &ndash; Student Budget Planner. Built for CS-181.</p>
+    <p id="clock" class="clock"></p>
+  </footer>
+  <button id="backToTop" class="back-to-top" type="button" hidden>Back to top</button>
+</body>
+</html>
