@@ -10,3 +10,28 @@ if (menuBtn && mainNav) {
   });
 }
 
+// ----- Dark mode saved with localStorage (Week 13) -----
+const darkBtn = document.getElementById('darkBtn');
+const applyDark = (on) => {
+  document.body.classList.toggle('dark', on);
+  if (darkBtn) darkBtn.textContent = on ? 'Light' : 'Dark';
+};
+let savedDark = false;
+try {
+  savedDark = localStorage.getItem('spendwiseDark') === 'true';
+} catch (err) {
+  savedDark = false;
+}
+applyDark(savedDark);
+if (darkBtn) {
+  darkBtn.addEventListener('click', () => {
+    const on = !document.body.classList.contains('dark');
+    applyDark(on);
+    try {
+      localStorage.setItem('spendwiseDark', String(on));
+    } catch (err) {
+      console.warn('Could not save theme', err);
+    }
+  });
+}
+
