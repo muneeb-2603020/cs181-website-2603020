@@ -39,3 +39,9 @@ main section p:first-of-type::first-letter { font-weight: 600; }
 .note::before { content: "Note: "; font-weight: 600; }
 .container { max-width: 1000px; margin: 0 auto; padding: 1.5rem 1rem; }
 
+/* Links */
+a:link { color: var(--primary); }
+a:visited { color: var(--muted); }
+a:hover { color: var(--accent); text-decoration: none; }
+a:active { color: var(--primary-dark); }
+
