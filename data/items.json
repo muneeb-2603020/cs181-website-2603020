@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Hostel rent",
+    "category": "Fixed",
+    "description": "Rent, electricity and internet for your room.",
+    "monthlyBudget": 15000,
+    "tip": "Share a room or split bills with roommates to cut costs.",
+    "image": "images/hostel.svg",
+    "alt": "Hostel rent icon"
+  },
+  {
+    "id": 2,
+    "name": "Food",
+    "category": "Flexible",
+    "description": "Mess, canteen and delivery meals.",
+    "monthlyBudget": 10000,
+    "tip": "Cook simple meals in a group and limit food delivery to once a week.",
+    "image": "images/food.svg",
+    "alt": "Food icon of a plate and fork"
+  },
+  {
+    "id": 3,
+    "name": "Transport",
+    "category": "Flexible",
+    "description": "Daily commute and trips home.",
+    "monthlyBudget": 4000,
+    "tip": "Use shared rides or a monthly pass instead of single rickshaw trips.",
+    "image": "images/transport.svg",
+    "alt": "Transport icon of a bus"
+  },
+  {
+    "id": 4,
+    "name": "Education",
+    "category": "Fixed",
+    "description": "Books, printing and course material.",
+    "monthlyBudget": 5000,
+    "tip": "Buy second-hand books and share notes with classmates.",
+    "image": "images/education.svg",
+    "alt": "Education icon of a book"
+  },
+  {
+    "id": 5,
+    "name": "Personal needs",
+    "category": "Flexible",
+    "description": "Phone data, toiletries and clothes.",
+    "monthlyBudget": 3000,
+    "tip": "Compare prices and buy essentials in bulk with friends.",
+    "image": "images/personal.svg",
+    "alt": "Personal needs icon of a shopping bag"
+  },
+  {
+    "id": 6,
+    "name": "Emergency savings",
+    "category": "Savings",
+    "description": "A small fund for unexpected costs.",
+    "monthlyBudget": 3000,
+    "tip": "Move savings aside on the first day of the month, before spending.",
+    "image": "images/savings.svg",
+    "alt": "Savings icon of a piggy bank"
+  }
+]
