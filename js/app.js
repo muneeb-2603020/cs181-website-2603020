@@ -142,3 +142,39 @@ if (cardsEl) {
   loadItems();
 }
 
+// ----- Contact form validation (Week 12) -----
+const form = document.getElementById('contactForm');
+if (form) {
+  const msg = document.getElementById('formMsg');
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  form.addEventListener('submit', (event) => {
+    const name = form.elements.name.value.trim();
+    const email = form.elements.email.value.trim();
+    const topic = form.elements.topic.value;
+    const message = form.elements.message.value.trim();
+    const errors = [];
+
+    form.querySelectorAll('.invalid').forEach((el) => el.classList.remove('invalid'));
+    const flag = (field, text) => {
+      errors.push(text);
+      form.elements[field].classList.add('invalid');
+    };
+
+    if (name === '') flag('name', 'Please enter your name.');
+    if (email === '') flag('email', 'Please enter your email.');
+    else if (!emailPattern.test(email)) flag('email', 'Please enter a valid email address.');
+    if (topic === '') flag('topic', 'Please choose a topic.');
+    if (message.length < 10) flag('message', 'Your message must be at least 10 characters.');
+
+    event.preventDefault();
+    if (errors.length > 0) {
+      msg.className = 'form-msg error';
+      msg.textContent = errors.join(' ');
+      return;
+    }
+    msg.className = 'form-msg success';
+    msg.textContent = `Thank you, ${name}! Your message has been received.`;
+    form.reset();
+  });
+}
