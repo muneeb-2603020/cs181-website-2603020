@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Categories | SpendWise</title>
+  <meta name="description" content="SpendWise helps university students plan and track their monthly budget.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="images/savings.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Spend<span>Wise</span></a>
+    <button id="menuBtn" class="icon-btn menu-btn" type="button" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+    <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+      <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="categories.html" aria-current="page">Categories</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </nav>
+    <button id="darkBtn" class="icon-btn" type="button" aria-label="Toggle dark mode">Dark</button>
+  </header>
+  <main>
+    <section class="container">
+      <h1>Expense categories and saving tips</h1>
+      <p>Browse the categories below. Use the buttons to filter or type in the search box.</p>
+      <div class="toolbar">
+        <label for="search">Search</label>
+        <input type="search" id="search" placeholder="Search by name or tip">
+        <div id="filters" class="filters" role="group" aria-label="Filter by type"></div>
+      </div>
+      <p id="status" class="note" aria-live="polite"></p>
+      <div id="cards" class="grid-3"></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> SpendWise &ndash; Student Budget Planner. Built for CS-181.</p>
+    <p id="clock" class="clock"></p>
+  </footer>
+  <button id="backToTop" class="back-to-top" type="button" hidden>Back to top</button>
+</body>
+</html>
