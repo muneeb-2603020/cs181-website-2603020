@@ -56,3 +56,89 @@ if (backToTop) {
   });
 }
 
+// ----- Categories page: fetch JSON, build cards, filter and search (Weeks 11-12) -----
+const cardsEl = document.getElementById('cards');
+if (cardsEl) {
+  const filtersEl = document.getElementById('filters');
+  const searchEl = document.getElementById('search');
+  const statusEl = document.getElementById('status');
+  let allItems = [];
+  let activeCategory = 'All';
+
+  const buildCard = (item) => {
+    const card = document.createElement('article');
+    card.className = 'card';
+
+    const img = document.createElement('img');
+    img.src = item.image;
+    img.alt = item.alt;
+    img.width = 72;
+    img.height = 72;
+
+    const title = document.createElement('h3');
+    title.textContent = item.name;
+
+    const tag = document.createElement('span');
+    tag.className = 'tag';
+    tag.textContent = item.category;
+
+    const desc = document.createElement('p');
+    desc.textContent = item.description;
+
+    const amount = document.createElement('p');
+    amount.className = 'amount';
+    amount.textContent = `Suggested: PKR ${item.monthlyBudget.toLocaleString()} / month`;
+
+    const tip = document.createElement('p');
+    tip.textContent = `Tip: ${item.tip}`;
+
+    card.append(img, title, tag, desc, amount, tip);
+    return card;
+  };
+
+  const render = () => {
+    const term = searchEl.value.trim().toLowerCase();
+    const shown = allItems
+      .filter((item) => activeCategory === 'All' || item.category === activeCategory)
+      .filter((item) => `${item.name} ${item.description} ${item.tip}`.toLowerCase().includes(term));
+    cardsEl.replaceChildren(...shown.map(buildCard));
+    const total = shown.reduce((sum, item) => sum + item.monthlyBudget, 0);
+    statusEl.textContent = shown.length === 0
+      ? 'No categories match your search.'
+      : `Showing ${shown.length} categories, total suggested budget PKR ${total.toLocaleString()}.`;
+  };
+
+  const buildFilters = () => {
+    const categories = ['All', ...new Set(allItems.map((item) => item.category))];
+    const buttons = categories.map((cat) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.textContent = cat;
+      btn.className = cat === activeCategory ? 'active' : '';
+      btn.addEventListener('click', () => {
+        activeCategory = cat;
+        filtersEl.querySelectorAll('button').forEach((b) => b.classList.toggle('active', b === btn));
+        render();
+      });
+      return btn;
+    });
+    filtersEl.replaceChildren(...buttons);
+  };
+
+  const loadItems = async () => {
+    try {
+      const response = await fetch('data/items.json');
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      allItems = await response.json();
+      buildFilters();
+      render();
+    } catch (err) {
+      statusEl.textContent = 'Sorry, the categories could not be loaded. Please try again later.';
+      console.error(err);
+    }
+  };
+
+  searchEl.addEventListener('input', render);
+  loadItems();
+}
+
