@@ -200,3 +200,12 @@ input:focus, select:focus, textarea:focus { outline: 3px solid var(--accent); bo
   .hero h1 { font-size: 2.2rem; }
 }
 
+/* Large screens */
+@media (min-width: 900px) {
+  .menu-btn { display: none; }
+  .main-nav { display: block; width: auto; order: 0; }
+  .main-nav ul { flex-direction: row; gap: 0.3rem; }
+  .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .hero { grid-template-columns: 1.2fr 1fr; }
+  .hero h1 { font-size: 2.8rem; }
+}
