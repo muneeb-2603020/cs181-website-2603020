@@ -45,4 +45,4 @@ W3C validator: all four pages and the stylesheet were checked with the W3C Nu HT
 ## Credits
 - Illustrations in `images/` are original SVG drawings created for this project.
 - Font: Poppins from Google Fonts.
-- Code structure, JavaScript and CSS written with help from an AI tool (Claude) and then reviewed and understood by the author.
+- Code structure, JavaScript and CSS written by student and also with help from an AI tool (Claude) and then reviewed and understood by the student.
