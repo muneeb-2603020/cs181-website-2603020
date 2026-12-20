@@ -35,3 +35,24 @@ if (darkBtn) {
   });
 }
 
+// ----- BOM: footer year, live clock, back to top (Week 13) -----
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+const clockEl = document.getElementById('clock');
+const updateClock = () => {
+  if (clockEl) clockEl.textContent = `Local time: ${new Date().toLocaleTimeString()}`;
+};
+updateClock();
+setInterval(updateClock, 1000);
+
+const backToTop = document.getElementById('backToTop');
+if (backToTop) {
+  window.addEventListener('scroll', () => {
+    backToTop.hidden = window.scrollY <= 300;
+  });
+  backToTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}
+
